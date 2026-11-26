@@ -1,0 +1,8 @@
+{
+  "name": "Remix Xəzri Bank – AI KOB Kredit İdarəetmə Sistemi",
+  "description": "Xəzri Bank üçün 5 qarşılıqlı əlaqəli AI agenti ilə KOB kredit müraciətlərinin emalı, sənəd təhlili, risk qiymətləndirməsi, memorandum hazırlanması və insan nəzarəti platforması.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
